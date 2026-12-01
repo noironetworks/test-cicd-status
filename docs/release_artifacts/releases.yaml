@@ -14777,7 +14777,7 @@ releases:
 - release_tag: 0.0.20261201.2
   release_streams:
   - release_name: 0.0.20261201.2.z
-    last_updated: 2026-12-01 15:14:05 PST
+    last_updated: 2026-12-01 15:31:51 PST
     container_images:
     - base-image:
       - cve: release_artifacts/0.0.20261201.2/z/opflex/0.0.20261201.2-cve-base.txt
@@ -17722,7 +17722,14 @@ releases:
         M: 243
         U: 0
       severity_type: grype
-    acc_provision: []
+    acc_provision:
+    - build-logs: release_artifacts/0.0.20261201.2/z/acc-provision/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:31:51 PST
+      commit:
+      - link: https://github.com/anmol372/acc-provision/commit/072a20713a4fa46e5fd3ea9707488f0273ac3c32
+        sha: 072a20713a4fa46e5fd3ea9707488f0273ac3c32
+      link: https://test.pypi.org/project/acc-provision/0.0.20261201.2.dev13/#files
+      tag: 0.0.20261201.2.dev13
   - release_name: 0.0.20261201.2
     last_updated: 2026-12-01 15:29:45 PST
     container_images:
