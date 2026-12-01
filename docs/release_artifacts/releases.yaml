@@ -15106,6 +15106,2622 @@ releases:
         M: 220
         U: 0
       severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/aci-containers-host/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 2
+          L: 87
+          M: 77
+          U: 0
+        sha: 8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+      build-logs: release_artifacts/0.0.20261201.2/z/aci-containers-host/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/aci-containers-host/0.0.20261201.2-cve.txt
+      docker: []
+      name: aci-containers-host
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:01:43.730743Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:01:32.536665Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:01:44.474047Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:01:43.950218Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:44.483852Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:01:44.474459Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:44.493288Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:01:44.484183Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:01:44.660972Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:01:44.639822Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:01:45.796506Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:01:44.661404Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:01:46.735127Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:01:46.574151Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:46.745094Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:01:46.735672Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:46.754333Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:01:46.745504Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:01:46.902801Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:01:46.891537Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:01:48.011536Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:01:46.948924Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:01:48.294538Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:01:48.163097Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:48.304661Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:01:48.295130Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:48.313823Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:01:48.305309Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:01:48.657388Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:01:48.646199Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:01:49.623683Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:01:48.657806Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:01:49.899928Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:01:49.784845Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:49.909611Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:01:49.900522Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:01:49.918623Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:01:49.910037Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:01:49.922357Z'
+        image: aci-containers-host
+        image_id: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+        references:
+        - digest: sha256:5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+          expires_at: 1796187703
+          image_id: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:01:44.493674Z'
+        - digest: sha256:5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+          expires_at: 1796187705
+          image_id: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:01:46.754773Z'
+        - digest: sha256:5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+          expires_at: 1796187707
+          image_id: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:01:48.314224Z'
+        - digest: sha256:5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+          expires_at: 1796187709
+          image_id: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+          reference: quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:01:49.920644Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:01:25.530959Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.z
+        sha: 5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369
+        sha: 5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.120126.3
+        sha: 5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/aci-containers-host:0.0.20261201.2.81c2369.rc1
+        sha: 5daea84f8a1ceb41c66f2db4b74fe66ff3dad7a59f0ce28f292bb6508f127de6
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/aci-containers-host/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+            counts:
+              C: 0
+              H: 2
+              L: 87
+              M: 77
+              U: 0
+            digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 2
+                L: 87
+                M: 77
+                U: 0
+              digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T23:00:59.567444Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-host/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:00:59.567444Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+              dockerfile: docker/travis/Dockerfile-host
+              image_id: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T22:49:25.581202Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-host/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 19
+              L: 140
+              M: 243
+              U: 0
+            digest: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 19
+                L: 140
+                M: 243
+                U: 0
+              digest: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+              observed_at: '2026-12-01T23:00:58.050182Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-host/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:00:58.050182Z'
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-host/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+        sbom:
+          digest: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 20
+            L: 144
+            M: 251
+            U: 0
+          digest: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 20
+              L: 144
+              M: 251
+              U: 0
+            digest: sha256:82c3ae0deed86f83cea11c146f3d897da04b09ceda7d67cd2cb5a533898db8cb
+            observed_at: '2026-12-01T23:01:25.526084Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:01:25.526084Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 19
+        L: 140
+        M: 243
+        U: 0
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/aci-containers-controller/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 6
+          L: 271
+          M: 203
+          U: 1
+        sha: 3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+      build-logs: release_artifacts/0.0.20261201.2/z/aci-containers-controller/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/aci-containers-controller/0.0.20261201.2-cve.txt
+      docker: []
+      name: aci-containers-controller
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:16.309128Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:05.998524Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:16.980290Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:16.484921Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:16.989940Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:16.980707Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:16.999053Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:16.990331Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:02:17.141909Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:17.131345Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:18.927875Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:17.142233Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:19.196793Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:19.073823Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:19.226984Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:19.197290Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:19.236399Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:19.227408Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:02:19.419832Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:19.410648Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:20.116946Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:19.420163Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:20.477726Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:20.364026Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:20.486455Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:20.478198Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:20.494289Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:20.486821Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:02:20.690329Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:20.679241Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:21.479567Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:20.690684Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:21.744894Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:21.647692Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:21.753581Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:21.745347Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:21.762102Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:21.753980Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:02:21.762809Z'
+        image: aci-containers-controller
+        image_id: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+        references:
+        - digest: sha256:45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+          expires_at: 1796187736
+          image_id: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:02:16.999359Z'
+        - digest: sha256:45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+          expires_at: 1796187738
+          image_id: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:02:19.237085Z'
+        - digest: sha256:45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+          expires_at: 1796187740
+          image_id: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:02:20.494634Z'
+        - digest: sha256:45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+          expires_at: 1796187741
+          image_id: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+          reference: quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:02:21.762495Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:02:02.799128Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.z
+        sha: 45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369
+        sha: 45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.120126.3
+        sha: 45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/aci-containers-controller:0.0.20261201.2.81c2369.rc1
+        sha: 45aa5c4f02e7e4abf6a32b7cda7bb94e31dcfb3b0e7311d35061ce83208c6904
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/aci-containers-controller/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+            counts:
+              C: 0
+              H: 6
+              L: 271
+              M: 203
+              U: 1
+            digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 6
+                L: 271
+                M: 203
+                U: 1
+              digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T23:01:56.765918Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-controller/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:01:56.765918Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+              dockerfile: docker/travis/Dockerfile-controller
+              image_id: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T22:49:29.381645Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-controller/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 10
+              L: 272
+              M: 204
+              U: 1
+            digest: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 10
+                L: 272
+                M: 204
+                U: 1
+              digest: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+              observed_at: '2026-12-01T23:01:54.098854Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-controller/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:01:54.098854Z'
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-controller/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+        sbom:
+          digest: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 7
+            L: 275
+            M: 212
+            U: 0
+          digest: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 7
+              L: 275
+              M: 212
+              U: 0
+            digest: sha256:8fbb754fe3af9157e71351055606aa82ea62f0ed9573f42b8af636bf3691cb14
+            observed_at: '2026-12-01T23:02:02.792707Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:02:02.792707Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 10
+        L: 272
+        M: 204
+        U: 1
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/cnideploy/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 6
+          L: 271
+          M: 203
+          U: 1
+        sha: 3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+      build-logs: release_artifacts/0.0.20261201.2/z/cnideploy/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/cnideploy/0.0.20261201.2-cve.txt
+      docker: []
+      name: cnideploy
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:44.193591Z'
+          phase: push
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:36.408325Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:45.550799Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:45.055377Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:45.560284Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:45.551222Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:45.568653Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:02:45.560602Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:02:45.702819Z'
+          phase: tag
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:45.690894Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:46.538491Z'
+          phase: push
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:45.703343Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:46.821398Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:46.669380Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:46.831041Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:46.821949Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:46.839738Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:02:46.831404Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:02:46.990815Z'
+          phase: tag
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:46.979032Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:47.797851Z'
+          phase: push
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:46.995427Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:48.089429Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:47.969292Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:48.099522Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:48.090006Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:48.109209Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:02:48.100098Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:02:48.245319Z'
+          phase: tag
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:48.234270Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:02:49.061672Z'
+          phase: push
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:48.245777Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:02:49.371813Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:49.227891Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:49.381842Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:49.372410Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:02:49.392373Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:02:49.382268Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:02:49.393273Z'
+        image: cnideploy
+        image_id: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+        references:
+        - digest: sha256:08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+          expires_at: 1796187764
+          image_id: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:02:45.568949Z'
+        - digest: sha256:08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+          expires_at: 1796187766
+          image_id: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:02:46.840127Z'
+        - digest: sha256:08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+          expires_at: 1796187767
+          image_id: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:02:48.109651Z'
+        - digest: sha256:08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+          expires_at: 1796187768
+          image_id: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+          reference: quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:02:49.392921Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:02:35.915777Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.z
+        sha: 08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369
+        sha: 08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.120126.3
+        sha: 08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/cnideploy:0.0.20261201.2.81c2369.rc1
+        sha: 08df55b2c7f3aa57339e223ac8aa96bccda28d582f7dc1c745c4d791ee6f77fb
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/cnideploy/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+            counts:
+              C: 0
+              H: 6
+              L: 271
+              M: 203
+              U: 1
+            digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 6
+                L: 271
+                M: 203
+                U: 1
+              digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T23:02:29.004839Z'
+              report: release_artifacts/0.0.20261201.2/z/cnideploy/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:02:29.004839Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+              dockerfile: docker/travis/Dockerfile-cnideploy
+              image_id: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T22:49:29.439198Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/cnideploy/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 24
+              L: 271
+              M: 220
+              U: 2
+            digest: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 24
+                L: 271
+                M: 220
+                U: 2
+              digest: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+              observed_at: '2026-12-01T23:02:26.493400Z'
+              report: release_artifacts/0.0.20261201.2/z/cnideploy/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:02:26.493400Z'
+            report: release_artifacts/0.0.20261201.2/z/cnideploy/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+        sbom:
+          digest: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 427
+            L: 311
+            M: 563
+            U: 18
+          digest: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 427
+              L: 311
+              M: 563
+              U: 18
+            digest: sha256:55f13f9e6d011ce9b93eebc546b705ebface32dbe1e7d36a345a045e10404730
+            observed_at: '2026-12-01T23:02:35.908668Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:02:35.908668Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 24
+        L: 271
+        M: 220
+        U: 2
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/aci-containers-operator/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 6
+          L: 271
+          M: 203
+          U: 1
+        sha: 3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+      build-logs: release_artifacts/0.0.20261201.2/z/aci-containers-operator/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/aci-containers-operator/0.0.20261201.2-cve.txt
+      docker: []
+      name: aci-containers-operator
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:07.903224Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:02.433603Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:08.613071Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:08.047161Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:08.622640Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:08.613495Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:08.631561Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:08.623029Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:08.780866Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:08.769901Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:09.636400Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:08.781222Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:09.914743Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:09.789477Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:09.924881Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:09.915261Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:09.934778Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:09.925824Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:10.479925Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:10.468779Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:11.211597Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:10.480364Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:11.488572Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:11.361918Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:11.498242Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:11.489147Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:11.507421Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:11.498796Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:11.686370Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:11.674933Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:12.640993Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:11.699771Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:12.971430Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:12.849066Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:12.981618Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:12.972223Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:12.990956Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:12.982157Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:03:12.991716Z'
+        image: aci-containers-operator
+        image_id: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+        references:
+        - digest: sha256:7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+          expires_at: 1796187787
+          image_id: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:03:08.631989Z'
+        - digest: sha256:7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+          expires_at: 1796187789
+          image_id: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:03:09.935183Z'
+        - digest: sha256:7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+          expires_at: 1796187791
+          image_id: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:03:11.507908Z'
+        - digest: sha256:7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+          expires_at: 1796187792
+          image_id: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+          reference: quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:03:12.991443Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:03:01.683225Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.z
+        sha: 7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369
+        sha: 7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.120126.3
+        sha: 7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/aci-containers-operator:0.0.20261201.2.81c2369.rc1
+        sha: 7f0b9ca22ca520846ac338accff7b5902c143f7ca407860b71401aec7eaef30b
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/aci-containers-operator/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+            counts:
+              C: 0
+              H: 6
+              L: 271
+              M: 203
+              U: 1
+            digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 6
+                L: 271
+                M: 203
+                U: 1
+              digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T23:02:56.001031Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-operator/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:02:56.001031Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+              dockerfile: docker/travis/Dockerfile-operator
+              image_id: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T22:49:29.500610Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-operator/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 10
+              L: 272
+              M: 204
+              U: 1
+            digest: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 10
+                L: 272
+                M: 204
+                U: 1
+              digest: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+              observed_at: '2026-12-01T23:02:53.353121Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-operator/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:02:53.353121Z'
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-operator/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+        sbom:
+          digest: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 7
+            L: 275
+            M: 212
+            U: 0
+          digest: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 7
+              L: 275
+              M: 212
+              U: 0
+            digest: sha256:0e3d679b49058060ed9af4287a61c10a68c2bfdfdf8a876348d60072997b957b
+            observed_at: '2026-12-01T23:03:01.676060Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:03:01.676060Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 10
+        L: 272
+        M: 204
+        U: 1
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/openvswitch/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 2
+          L: 87
+          M: 77
+          U: 0
+        sha: 8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+      build-logs: release_artifacts/0.0.20261201.2/z/openvswitch/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/openvswitch/0.0.20261201.2-cve.txt
+      docker: []
+      name: openvswitch
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:34.266024Z'
+          phase: push
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:26.862135Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:35.210629Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:34.699859Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:35.220307Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:35.211057Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:35.229252Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:35.220769Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:35.365357Z'
+          phase: tag
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:35.354024Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:36.309912Z'
+          phase: push
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:35.365777Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:36.661138Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:36.532518Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:36.671218Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:36.661661Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:36.680467Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:36.671633Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:36.824437Z'
+          phase: tag
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:36.812315Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:37.717510Z'
+          phase: push
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:36.824835Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:37.968127Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:37.866711Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:37.978393Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:37.968674Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:37.987756Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:37.978882Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:38.521972Z'
+          phase: tag
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:38.511042Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:39.453408Z'
+          phase: push
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:38.522394Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:39.705774Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:39.608659Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:39.715629Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:39.706329Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:39.724546Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:03:39.716138Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:03:39.725239Z'
+        image: openvswitch
+        image_id: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+        references:
+        - digest: sha256:b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+          expires_at: 1796187814
+          image_id: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:03:35.229570Z'
+        - digest: sha256:b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+          expires_at: 1796187816
+          image_id: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:03:36.680835Z'
+        - digest: sha256:b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+          expires_at: 1796187817
+          image_id: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:03:37.988175Z'
+        - digest: sha256:b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+          expires_at: 1796187819
+          image_id: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+          reference: quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:03:39.724943Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:03:26.738075Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.z
+        sha: b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369
+        sha: b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.120126.3
+        sha: b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/openvswitch:0.0.20261201.2.81c2369.rc1
+        sha: b166d1aa5d15bedf746e26818633e2d59d1b9e390f8d7d2254df6807b0ed74de
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/openvswitch/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+            counts:
+              C: 0
+              H: 2
+              L: 87
+              M: 77
+              U: 0
+            digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 2
+                L: 87
+                M: 77
+                U: 0
+              digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T23:03:19.308377Z'
+              report: release_artifacts/0.0.20261201.2/z/openvswitch/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:03:19.308377Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+              dockerfile: docker/travis/Dockerfile-openvswitch
+              image_id: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T22:49:29.569693Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/openvswitch/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 0
+              H: 7
+              L: 253
+              M: 232
+              U: 0
+            digest: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 7
+                L: 253
+                M: 232
+                U: 0
+              digest: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+              observed_at: '2026-12-01T23:03:17.826235Z'
+              report: release_artifacts/0.0.20261201.2/z/openvswitch/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:03:17.826235Z'
+            report: release_artifacts/0.0.20261201.2/z/openvswitch/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+        sbom:
+          digest: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 6
+            L: 256
+            M: 226
+            U: 0
+          digest: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 6
+              L: 256
+              M: 226
+              U: 0
+            digest: sha256:8b6721672b7738b66c2d81a64e958ad4905a5a391ecd7e4d7aacc9550b88fc02
+            observed_at: '2026-12-01T23:03:26.732813Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:03:26.732813Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 0
+        H: 7
+        L: 253
+        M: 232
+        U: 0
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 6
+          L: 271
+          M: 203
+          U: 1
+        sha: 3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+      build-logs: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/0.0.20261201.2-cve.txt
+      docker: []
+      name: aci-containers-webhook
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:57.254766Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:52.084885Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:58.010268Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:57.489213Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:58.020200Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:58.010705Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:58.030114Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:03:58.020658Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:58.205822Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:58.194469Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:03:59.006460Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:58.206230Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:03:59.284258Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:59.161681Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:59.294502Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:59.284767Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:03:59.304123Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:03:59.295000Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:03:59.447181Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:59.435792Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:00.239477Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:03:59.447592Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:00.522168Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:00.390305Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:00.531838Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:00.522752Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:00.540684Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:00.532269Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:00.718061Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:00.707503Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:01.508841Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:00.718446Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:01.805406Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:01.685933Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:01.814147Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:01.805883Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:01.822683Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:01.814549Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:04:01.823350Z'
+        image: aci-containers-webhook
+        image_id: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+        references:
+        - digest: sha256:3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+          expires_at: 1796187837
+          image_id: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:03:58.030600Z'
+        - digest: sha256:3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+          expires_at: 1796187838
+          image_id: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:03:59.307083Z'
+        - digest: sha256:3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+          expires_at: 1796187840
+          image_id: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:04:00.541098Z'
+        - digest: sha256:3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+          expires_at: 1796187841
+          image_id: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+          reference: quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:04:01.823065Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:03:51.925724Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.z
+        sha: 3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369
+        sha: 3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.120126.3
+        sha: 3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/aci-containers-webhook:0.0.20261201.2.81c2369.rc1
+        sha: 3018bfc65ee8dacba4150e4acbf3c8b3db82cfdd7eab0fd465748e78ce186b64
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+            counts:
+              C: 0
+              H: 6
+              L: 271
+              M: 203
+              U: 1
+            digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 6
+                L: 271
+                M: 203
+                U: 1
+              digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T23:03:46.373102Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:03:46.373102Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+              dockerfile: docker/travis/Dockerfile-webhook
+              image_id: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T22:49:29.629439Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 10
+              L: 271
+              M: 204
+              U: 1
+            digest: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 10
+                L: 271
+                M: 204
+                U: 1
+              digest: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+              observed_at: '2026-12-01T23:03:43.758852Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:03:43.758852Z'
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-webhook/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+        sbom:
+          digest: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 7
+            L: 275
+            M: 212
+            U: 0
+          digest: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 7
+              L: 275
+              M: 212
+              U: 0
+            digest: sha256:b4c2fed340edbd8a104ef4391bc6d818da09508849529fa216dded53c52e0c6a
+            observed_at: '2026-12-01T23:03:51.918401Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:03:51.918401Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 10
+        L: 271
+        M: 204
+        U: 1
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 6
+          L: 271
+          M: 203
+          U: 1
+        sha: 3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+      build-logs: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/0.0.20261201.2-cve.txt
+      docker: []
+      name: aci-containers-certmanager
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:20.457340Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:13.990537Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:21.164660Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:20.598260Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:21.173856Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:21.165089Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:21.182112Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:21.174158Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:21.418974Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:21.407465Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:22.187802Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:21.419385Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:23.124165Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:22.997016Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:23.134049Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:23.124683Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:23.143335Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:23.134511Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:23.298068Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:23.287061Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:24.135496Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:23.298458Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:24.399939Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:24.255248Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:24.410038Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:24.400502Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:24.419528Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:24.410429Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:24.566744Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:24.555361Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:25.374582Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:24.567190Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:25.671741Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:25.513761Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:25.686944Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:25.676869Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:25.696346Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:25.687487Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:04:25.697136Z'
+        image: aci-containers-certmanager
+        image_id: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+        references:
+        - digest: sha256:1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+          expires_at: 1796187860
+          image_id: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:04:21.182423Z'
+        - digest: sha256:1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+          expires_at: 1796187862
+          image_id: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:04:23.143780Z'
+        - digest: sha256:1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+          expires_at: 1796187864
+          image_id: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:04:24.420030Z'
+        - digest: sha256:1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+          expires_at: 1796187865
+          image_id: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+          reference: quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:04:25.696822Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:04:13.848213Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.z
+        sha: 1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369
+        sha: 1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.120126.3
+        sha: 1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/aci-containers-certmanager:0.0.20261201.2.81c2369.rc1
+        sha: 1546507c85d325f9443f4bc373ad89d0e119c75dfbe490075570a3cc24d1867d
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+            counts:
+              C: 0
+              H: 6
+              L: 271
+              M: 203
+              U: 1
+            digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 6
+                L: 271
+                M: 203
+                U: 1
+              digest: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T23:04:08.349104Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:04:08.349104Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:3fe9cb1e41ae96bc810fd250c173acc5ec8e4fca154f9888c8d5f33b37d80bb4
+              dockerfile: docker/travis/Dockerfile-certmanager
+              image_id: sha256:51bd17d963d27116dd7b8c0b91ef40997eb238abe12f07a9af7eb698933c226a
+              observed_at: '2026-12-01T22:49:29.688106Z'
+              reference: registry.access.redhat.com/ubi9/ubi:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 10
+              L: 271
+              M: 204
+              U: 1
+            digest: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 10
+                L: 271
+                M: 204
+                U: 1
+              digest: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+              observed_at: '2026-12-01T23:04:05.705739Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:04:05.705739Z'
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-certmanager/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+        sbom:
+          digest: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 7
+            L: 275
+            M: 212
+            U: 0
+          digest: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 7
+              L: 275
+              M: 212
+              U: 0
+            digest: sha256:787c08af054d94238db29d87d752c66e6babc1815f1b60726f5e9c05e4de3f66
+            observed_at: '2026-12-01T23:04:13.841566Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:04:13.841566Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 10
+        L: 271
+        M: 204
+        U: 1
+      severity_type: grype
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 2
+          L: 87
+          M: 77
+          U: 0
+        sha: 8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+      build-logs: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:04:55 PST
+      commit:
+      - link: https://github.com/anmol372/aci-containers/commit/08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+        sha: 08ece72cb20d4f6ca80bc5c99ce21eaf13b18ac9
+      cve: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/0.0.20261201.2-cve.txt
+      docker: []
+      name: aci-containers-host-ovscni
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:49.578629Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:42.042359Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:50.213822Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:49.728620Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:50.223126Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:50.214223Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:50.231510Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:04:50.223408Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:50.407864Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:50.396396Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:51.523190Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:50.408240Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:51.865893Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:51.760015Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:51.875441Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:51.866372Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:51.884247Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+          started_at: '2026-12-01T23:04:51.875788Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:52.009972Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:51.998607Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:53.099378Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:52.010422Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:53.346341Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:53.211529Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:53.356503Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:53.346881Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:53.366151Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:04:53.357015Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:04:53.523950Z'
+          phase: tag
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:53.508575Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:04:54.723635Z'
+          phase: push
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:53.524446Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:04:55.071754Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:54.950608Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:55.082309Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:55.072326Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:04:55.092040Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:04:55.082802Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:04:55.092859Z'
+        image: aci-containers-host-ovscni
+        image_id: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+        references:
+        - digest: sha256:402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+          expires_at: 1796187889
+          image_id: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:04:50.231801Z'
+        - digest: sha256:402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+          expires_at: 1796187891
+          image_id: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.3
+          verified_at: '2026-12-01T23:04:51.884597Z'
+        - digest: sha256:402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+          expires_at: 1796187892
+          image_id: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:04:53.366624Z'
+        - digest: sha256:402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+          expires_at: 1796187894
+          image_id: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+          reference: quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:04:55.092537Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:04:41.909452Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.z
+        sha: 402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369
+        sha: 402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.120126.3
+        sha: 402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+        tag: 0.0.20261201.2.81c2369.120126.3
+      - link: https://quay.io/anmrasto/aci-containers-host-ovscni:0.0.20261201.2.81c2369.rc1
+        sha: 402415d9ea9acf36eadf3608ec8381afcf3ad22da4449cd82843d91d0a5d2f42
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+            counts:
+              C: 0
+              H: 2
+              L: 87
+              M: 77
+              U: 0
+            digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 2
+                L: 87
+                M: 77
+                U: 0
+              digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T23:04:32.915149Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/scans/46763563202-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:04:32.915149Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+              dockerfile: docker/travis/Dockerfile-host
+              image_id: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T22:49:25.637451Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/scans/46763563202-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 1
+              H: 19
+              L: 140
+              M: 243
+              U: 0
+            digest: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 1
+                H: 19
+                L: 140
+                M: 243
+                U: 0
+              digest: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+              observed_at: '2026-12-01T23:04:31.376919Z'
+              report: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/scans/46763563202-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:04:31.376919Z'
+            report: release_artifacts/0.0.20261201.2/z/aci-containers-host-ovscni/scans/46763563202-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+        sbom:
+          digest: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 20
+            L: 144
+            M: 251
+            U: 0
+          digest: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 20
+              L: 144
+              M: 251
+              U: 0
+            digest: sha256:fedc08df9785e489029d66775ab6c72db93db01ddbb1e69fbe9ef9a07dfec901
+            observed_at: '2026-12-01T23:04:41.903637Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:04:41.903637Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 1
+        H: 19
+        L: 140
+        M: 243
+        U: 0
+      severity_type: grype
     acc_provision: []
   - release_name: 0.0.20261201.2
     last_updated: 2026-12-01 15:14:05 PST
