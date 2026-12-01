@@ -1,0 +1,108 @@
+{
+  "base": {
+    "base_repository_digest": "sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411",
+    "counts": {
+      "C": 0,
+      "H": 2,
+      "L": 87,
+      "M": 77,
+      "U": 0
+    },
+    "digest": "sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c",
+    "freshness": {
+      "state": "unknown"
+    },
+    "last_success": {
+      "counts": {
+        "C": 0,
+        "H": 2,
+        "L": 87,
+        "M": 77,
+        "U": 0
+      },
+      "digest": "sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c",
+      "observed_at": "2026-12-01T23:13:40.712741Z",
+      "report": "cve-base.json",
+      "scanner": "grype@0.121.3"
+    },
+    "observed_at": "2026-12-01T23:13:40.712741Z",
+    "provenance": {
+      "captured_before_build": true,
+      "digest": "sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411",
+      "dockerfile": "docker/travis/Dockerfile-opflex",
+      "image_id": "sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c",
+      "observed_at": "2026-12-01T22:48:46.201396Z",
+      "reference": "registry.access.redhat.com/ubi9/ubi-minimal:latest",
+      "state": "ok"
+    },
+    "report": "cve-base.json",
+    "scanner": "grype@0.121.3",
+    "state": "ok"
+  },
+  "image": {
+    "counts": {
+      "C": 0,
+      "H": 7,
+      "L": 246,
+      "M": 220,
+      "U": 0
+    },
+    "digest": "sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2",
+    "freshness": {
+      "state": "unknown"
+    },
+    "last_success": {
+      "counts": {
+        "C": 0,
+        "H": 7,
+        "L": 246,
+        "M": 220,
+        "U": 0
+      },
+      "digest": "sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2",
+      "observed_at": "2026-12-01T23:13:38.100305Z",
+      "report": "cve.json",
+      "scanner": "grype@0.121.3"
+    },
+    "observed_at": "2026-12-01T23:13:38.100305Z",
+    "report": "cve.json",
+    "scanner": "grype@0.121.3",
+    "state": "ok"
+  },
+  "image_id": "sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2",
+  "sbom": {
+    "digest": "sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2",
+    "scanner": "syft@1.57.1",
+    "state": "ok"
+  },
+  "trivy": {
+    "counts": {
+      "C": 0,
+      "H": 6,
+      "L": 249,
+      "M": 214,
+      "U": 0
+    },
+    "digest": "sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2",
+    "freshness": {
+      "state": "unknown"
+    },
+    "last_success": {
+      "counts": {
+        "C": 0,
+        "H": 6,
+        "L": 249,
+        "M": 214,
+        "U": 0
+      },
+      "digest": "sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2",
+      "observed_at": "2026-12-01T23:13:51.654947Z",
+      "report": "trivy.json",
+      "scanner": "trivy@0.76.2"
+    },
+    "observed_at": "2026-12-01T23:13:51.654947Z",
+    "report": "trivy.json",
+    "scanner": "trivy@0.76.2",
+    "state": "ok"
+  }
+}
