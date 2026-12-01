@@ -14774,3 +14774,341 @@ releases:
     container_images: []
     acc_provision: []
     released: false
+- release_tag: 0.0.20261201.2
+  release_streams:
+  - release_name: 0.0.20261201.2.z
+    last_updated: 2026-12-01 15:14:05 PST
+    container_images:
+    - base-image:
+      - cve: release_artifacts/0.0.20261201.2/z/opflex/0.0.20261201.2-cve-base.txt
+        severity:
+        - C: 0
+          H: 2
+          L: 87
+          M: 77
+          U: 0
+        sha: 8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+      build-logs: release_artifacts/0.0.20261201.2/z/opflex/0.0.20261201.2-buildlog.txt
+      build-time: 2026-12-01 15:14:05 PST
+      commit:
+      - link: https://github.com/anmol372/opflex/commit/eff22a483d1d1cf1f879875730502703ed34d19a
+        sha: eff22a483d1d1cf1f879875730502703ed34d19a
+      cve: release_artifacts/0.0.20261201.2/z/opflex/0.0.20261201.2-cve.txt
+      docker: []
+      name: opflex
+      publication:
+        alias_policy: aliases-last
+        attempts:
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:14:02.857621Z'
+          phase: push
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:13:51.721180Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:14:03.337565Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:14:02.919106Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:03.354068Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:14:03.338061Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:03.370528Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369
+          started_at: '2026-12-01T23:14:03.354630Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:14:03.594521Z'
+          phase: tag
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+          started_at: '2026-12-01T23:14:03.577071Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:14:04.065089Z'
+          phase: push
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+          started_at: '2026-12-01T23:14:03.595033Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:14:04.176426Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+          started_at: '2026-12-01T23:14:04.127229Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:04.193452Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+          started_at: '2026-12-01T23:14:04.177010Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:04.209792Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+          started_at: '2026-12-01T23:14:04.194080Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:14:04.292903Z'
+          phase: tag
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:14:04.275297Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:14:04.755209Z'
+          phase: push
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:14:04.293452Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:14:04.882655Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:14:04.828743Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:04.899684Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:14:04.883283Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:04.916562Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+          started_at: '2026-12-01T23:14:04.900313Z'
+          state: ok
+        - command:
+          - docker
+          - tag
+          finished_at: '2026-12-01T23:14:05.000531Z'
+          phase: tag
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:14:04.982584Z'
+          state: ok
+        - command:
+          - docker
+          - push
+          finished_at: '2026-12-01T23:14:05.448265Z'
+          phase: push
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:14:05.001164Z'
+          state: ok
+        - command:
+          - docker
+          - pull
+          finished_at: '2026-12-01T23:14:05.668837Z'
+          phase: verify-pull
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:14:05.586999Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:05.685528Z'
+          phase: verify-digest
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:14:05.669469Z'
+          state: ok
+        - command:
+          - docker
+          - image
+          finished_at: '2026-12-01T23:14:05.702101Z'
+          phase: verify-image-id
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+          started_at: '2026-12-01T23:14:05.686248Z'
+          state: ok
+        critical_failure: null
+        finished_at: '2026-12-01T23:14:05.703392Z'
+        image: opflex
+        image_id: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+        references:
+        - digest: sha256:95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+          expires_at: 1796188442
+          image_id: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369
+          verified_at: '2026-12-01T23:14:03.462075Z'
+        - digest: sha256:95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+          expires_at: 1796188443
+          image_id: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.120126.8
+          verified_at: '2026-12-01T23:14:04.210366Z'
+        - digest: sha256:95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+          expires_at: 1796188444
+          image_id: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.rc1
+          verified_at: '2026-12-01T23:14:04.917216Z'
+        - digest: sha256:95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+          expires_at: 1796188445
+          image_id: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+          reference: quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+          registry: rehearsal
+          reused: false
+          tag: 0.0.20261201.2.81c2369.z
+          verified_at: '2026-12-01T23:14:05.702968Z'
+        scan_policy: advisory
+        schema_version: 1
+        started_at: '2026-12-01T23:13:51.661535Z'
+        state: complete
+      quay: []
+      rehearsal:
+      - link: https://quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.z
+        sha: 95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+        tag: 0.0.20261201.2.81c2369.z
+      - link: https://quay.io/anmrasto/opflex:0.0.20261201.2.81c2369
+        sha: 95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+        tag: 0.0.20261201.2.81c2369
+      - link: https://quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.120126.8
+        sha: 95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+        tag: 0.0.20261201.2.81c2369.120126.8
+      - link: https://quay.io/anmrasto/opflex:0.0.20261201.2.81c2369.rc1
+        sha: 95afa853b7e0238a0284a32aeb54b3461d24d5fe6d842b91e1cf08b5cb80f627
+        tag: 0.0.20261201.2.81c2369.rc1
+      sbom: release_artifacts/0.0.20261201.2/z/opflex/0.0.20261201.2-sbom.txt
+      scan:
+        build:
+          base:
+            base_repository_digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+            counts:
+              C: 0
+              H: 2
+              L: 87
+              M: 77
+              U: 0
+            digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 2
+                L: 87
+                M: 77
+                U: 0
+              digest: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T23:13:40.712741Z'
+              report: release_artifacts/0.0.20261201.2/z/opflex/scans/46763556255-1/cve-base.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:13:40.712741Z'
+            provenance:
+              captured_before_build: true
+              digest: sha256:8f9823218c47955ba8bb32eb9840a3c0ee5c95a026f301cc96d041afa9fec411
+              dockerfile: docker/travis/Dockerfile-opflex
+              image_id: sha256:9aaa9142a080b8de0e88f9943c9dc36463f4a956af7febdc77a8852a14f4610c
+              observed_at: '2026-12-01T22:48:46.201396Z'
+              reference: registry.access.redhat.com/ubi9/ubi-minimal:latest
+              state: ok
+            report: release_artifacts/0.0.20261201.2/z/opflex/scans/46763556255-1/cve-base.txt
+            scanner: grype@0.121.3
+            state: ok
+          image:
+            counts:
+              C: 0
+              H: 7
+              L: 246
+              M: 220
+              U: 0
+            digest: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+            freshness:
+              state: unknown
+            last_success:
+              counts:
+                C: 0
+                H: 7
+                L: 246
+                M: 220
+                U: 0
+              digest: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+              observed_at: '2026-12-01T23:13:38.100305Z'
+              report: release_artifacts/0.0.20261201.2/z/opflex/scans/46763556255-1/cve.txt
+              scanner: grype@0.121.3
+            observed_at: '2026-12-01T23:13:38.100305Z'
+            report: release_artifacts/0.0.20261201.2/z/opflex/scans/46763556255-1/cve.txt
+            scanner: grype@0.121.3
+            state: ok
+      scan-tools:
+        image_id: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+        sbom:
+          digest: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+          scanner: syft@1.57.1
+          state: ok
+        trivy:
+          counts:
+            C: 0
+            H: 6
+            L: 249
+            M: 214
+            U: 0
+          digest: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+          freshness:
+            state: unknown
+          last_success:
+            counts:
+              C: 0
+              H: 6
+              L: 249
+              M: 214
+              U: 0
+            digest: sha256:d142b9bbc3dd890ba6a1dc5071da9d30701a9ff1367a459ce5e7f8de220472d2
+            observed_at: '2026-12-01T23:13:51.654947Z'
+            report: trivy.json
+            scanner: trivy@0.76.2
+          observed_at: '2026-12-01T23:13:51.654947Z'
+          report: trivy.json
+          scanner: trivy@0.76.2
+          state: ok
+      severity:
+      - C: 0
+        H: 7
+        L: 246
+        M: 220
+        U: 0
+      severity_type: grype
+    acc_provision: []
+  - release_name: 0.0.20261201.2
+    last_updated: 2026-12-01 15:14:05 PST
+    container_images: []
+    acc_provision: []
+    released: false
