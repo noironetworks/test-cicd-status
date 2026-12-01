@@ -1,0 +1,30 @@
+{
+  "state": "ok",
+  "observed_at": "2026-12-01T20:00:00.813569Z",
+  "freshness": {
+    "state": "unknown"
+  },
+  "digest": "sha256:9afe6bdf435b808d576d20b475dafeb1d9d3d173ed5869b859ffa7da5c12299e",
+  "scanner": "grype@0.121.3",
+  "report": "cve.json",
+  "counts": {
+    "C": 1,
+    "H": 10,
+    "M": 204,
+    "L": 271,
+    "U": 1
+  },
+  "last_success": {
+    "digest": "sha256:9afe6bdf435b808d576d20b475dafeb1d9d3d173ed5869b859ffa7da5c12299e",
+    "observed_at": "2026-12-01T20:00:00.813569Z",
+    "scanner": "grype@0.121.3",
+    "report": "cve.json",
+    "counts": {
+      "C": 1,
+      "H": 10,
+      "M": 204,
+      "L": 271,
+      "U": 1
+    }
+  }
+}

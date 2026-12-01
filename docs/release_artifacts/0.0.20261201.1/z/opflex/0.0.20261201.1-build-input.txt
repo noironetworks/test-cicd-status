@@ -1,0 +1,2 @@
+opflex_build_base_ref=quay.io/anmrasto/opflex-build-base@sha256:65d7ed57b6defe2089ddc1ef5805126049f44b48c8d1ee62b81499124c03dd9a
+opflex_build_base_digest=sha256:65d7ed57b6defe2089ddc1ef5805126049f44b48c8d1ee62b81499124c03dd9a
