@@ -17759,6 +17759,7 @@ releases:
       - link: https://github.com/anmol372/opflex/commit/eff22a483d1d1cf1f879875730502703ed34d19a
         sha: eff22a483d1d1cf1f879875730502703ed34d19a
       cve: release_artifacts/0.0.20261201.2/r/opflex/0.0.20261201.2-cve.txt
+      cve_error: Scanning Queued in Quay
       docker: []
       name: opflex
       publication:
