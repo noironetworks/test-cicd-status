@@ -17731,7 +17731,7 @@ releases:
       link: https://test.pypi.org/project/acc-provision/0.0.20261201.2.dev13/#files
       tag: 0.0.20261201.2.dev13
   - release_name: 0.0.20261201.2
-    last_updated: 2026-12-01 20:32:00 PST
+    last_updated: 2026-12-01 20:39:57 PST
     container_images:
     - base-image:
       - cve: release_artifacts/0.0.20261201.2/r/opflex/0.0.20261201.2-cve-base.txt
@@ -20705,13 +20705,13 @@ releases:
       severity_type: grype
       update-release-cves-until: 2028-11-30 15:30:44 PST
     acc_provision:
-    - build-logs: release_artifacts/0.0.20261201.2/r/acc-provision/0.0.20261201.2.post1-buildlog.txt
-      build-time: 2026-12-01 20:32:00 PST
+    - build-logs: release_artifacts/0.0.20261201.2/r/acc-provision/0.0.20261201.2.post2-buildlog.txt
+      build-time: 2026-12-01 20:39:57 PST
       commit:
       - link: https://github.com/anmol372/acc-provision/commit/072a20713a4fa46e5fd3ea9707488f0273ac3c32
         sha: 072a20713a4fa46e5fd3ea9707488f0273ac3c32
-      link: https://test.pypi.org/project/acc-provision/0.0.20261201.2.post1/#files
-      tag: 0.0.20261201.2.post1
+      link: https://test.pypi.org/project/acc-provision/0.0.20261201.2.post2/#files
+      tag: 0.0.20261201.2.post2
     released: true
   - release_name: 0.0.20261201.2.rc1
     last_updated: 2026-12-01 15:26:38 PST
