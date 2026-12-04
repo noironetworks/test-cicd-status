@@ -29238,7 +29238,7 @@ releases:
 - release_tag: 0.0.20261203.31
   release_streams:
   - release_name: 0.0.20261203.31.z
-    last_updated: 2026-12-03 18:37:02 PST
+    last_updated: 2026-12-03 18:54:32 PST
     container_images:
     - base-image:
       - cve: release_artifacts/0.0.20261203.31/z/opflex/0.0.20261203.31-cve-base.txt
@@ -32579,7 +32579,14 @@ releases:
         M: 237
         U: 0
       severity_type: grype
-    acc_provision: []
+    acc_provision:
+    - build-logs: release_artifacts/0.0.20261203.31/z/acc-provision/0.0.20261203.31-buildlog.txt
+      build-time: 2026-12-03 18:54:32 PST
+      commit:
+      - link: https://github.com/anmol372/acc-provision/commit/16df9c7de1322fb3cade08e5bdfe24a6f38b0d94
+        sha: 16df9c7de1322fb3cade08e5bdfe24a6f38b0d94
+      link: https://test.pypi.org/project/acc-provision/0.0.20261203.31.dev18/#files
+      tag: 0.0.20261203.31.dev18
   - release_name: 0.0.20261203.31
     last_updated: 2026-12-03 18:48:41 PST
     container_images:

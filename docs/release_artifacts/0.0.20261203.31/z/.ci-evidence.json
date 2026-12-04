@@ -80,6 +80,15 @@
         1
       ],
       "source_sha": "5b471e8f95aa9ff15bb90958a20cbc6521631f0d"
+    },
+    "package:anmol372/acc-provision:acc-provision": {
+      "bundle_sha256": "1ee31f1e15ccf88363c1f12624439904cf26e68c0d49ceeb860f2f24b18f7d1e",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254928308,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
     }
   },
   "schema_version": 1
