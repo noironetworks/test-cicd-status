@@ -1,0 +1,108 @@
+{
+  "base": {
+    "base_repository_digest": "sha256:7e9e550cff08de263c70e4808b5d93d3cc9efd371e23e5ef2700919896696609",
+    "counts": {
+      "C": 0,
+      "H": 6,
+      "L": 273,
+      "M": 198,
+      "U": 1
+    },
+    "digest": "sha256:7df28903b46b727ab31a59745a2ae9d762bf5aa50aab5d91d4e0775b765731dd",
+    "freshness": {
+      "state": "unknown"
+    },
+    "last_success": {
+      "counts": {
+        "C": 0,
+        "H": 6,
+        "L": 273,
+        "M": 198,
+        "U": 1
+      },
+      "digest": "sha256:7df28903b46b727ab31a59745a2ae9d762bf5aa50aab5d91d4e0775b765731dd",
+      "observed_at": "2026-12-04T02:30:27.597455Z",
+      "report": "cve-base.json",
+      "scanner": "grype@0.121.3"
+    },
+    "observed_at": "2026-12-04T02:30:27.597455Z",
+    "provenance": {
+      "captured_before_build": true,
+      "digest": "sha256:7e9e550cff08de263c70e4808b5d93d3cc9efd371e23e5ef2700919896696609",
+      "dockerfile": "docker/travis/Dockerfile-certmanager",
+      "image_id": "sha256:7df28903b46b727ab31a59745a2ae9d762bf5aa50aab5d91d4e0775b765731dd",
+      "observed_at": "2026-12-04T02:07:21.462097Z",
+      "reference": "registry.access.redhat.com/ubi9/ubi:latest",
+      "state": "ok"
+    },
+    "report": "cve-base.json",
+    "scanner": "grype@0.121.3",
+    "state": "ok"
+  },
+  "image": {
+    "counts": {
+      "C": 1,
+      "H": 10,
+      "L": 273,
+      "M": 199,
+      "U": 1
+    },
+    "digest": "sha256:7e13a535e5c4363d39ccccecc998e74baa6dd25ed6deaddccbc6bd2086097d8f",
+    "freshness": {
+      "state": "unknown"
+    },
+    "last_success": {
+      "counts": {
+        "C": 1,
+        "H": 10,
+        "L": 273,
+        "M": 199,
+        "U": 1
+      },
+      "digest": "sha256:7e13a535e5c4363d39ccccecc998e74baa6dd25ed6deaddccbc6bd2086097d8f",
+      "observed_at": "2026-12-04T02:30:22.207662Z",
+      "report": "cve.json",
+      "scanner": "grype@0.121.3"
+    },
+    "observed_at": "2026-12-04T02:30:22.207662Z",
+    "report": "cve.json",
+    "scanner": "grype@0.121.3",
+    "state": "ok"
+  },
+  "image_id": "sha256:7e13a535e5c4363d39ccccecc998e74baa6dd25ed6deaddccbc6bd2086097d8f",
+  "sbom": {
+    "digest": "sha256:7e13a535e5c4363d39ccccecc998e74baa6dd25ed6deaddccbc6bd2086097d8f",
+    "scanner": "syft@1.57.1",
+    "state": "ok"
+  },
+  "trivy": {
+    "counts": {
+      "C": 0,
+      "H": 8,
+      "L": 277,
+      "M": 211,
+      "U": 0
+    },
+    "digest": "sha256:7e13a535e5c4363d39ccccecc998e74baa6dd25ed6deaddccbc6bd2086097d8f",
+    "freshness": {
+      "state": "unknown"
+    },
+    "last_success": {
+      "counts": {
+        "C": 0,
+        "H": 8,
+        "L": 277,
+        "M": 211,
+        "U": 0
+      },
+      "digest": "sha256:7e13a535e5c4363d39ccccecc998e74baa6dd25ed6deaddccbc6bd2086097d8f",
+      "observed_at": "2026-12-04T02:30:34.803618Z",
+      "report": "trivy.json",
+      "scanner": "trivy@0.76.2"
+    },
+    "observed_at": "2026-12-04T02:30:34.803618Z",
+    "report": "trivy.json",
+    "scanner": "trivy@0.76.2",
+    "state": "ok"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "components": {
+    "package:anmol372/acc-provision:acc-provision": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:aci-containers-certmanager": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:aci-containers-controller": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:aci-containers-host": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:aci-containers-host-ovscni": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:aci-containers-operator": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:aci-containers-webhook": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:cnideploy": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:openvswitch": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    },
+    "package:anmol372/acc-provision:opflex": {
+      "bundle_sha256": "2caf1f20a8c5f89e02f37ef8158e554b5a0237f0abcba73e05e96b3ff7316ccd",
+      "cicd_sha": "c78649cb793e13139fe211d72d71a219abf16a53",
+      "order": [
+        47254171349,
+        1
+      ],
+      "source_sha": "16df9c7de1322fb3cade08e5bdfe24a6f38b0d94"
+    }
+  },
+  "image_selections": {
+    "anmol372/acc-provision:aci-containers-certmanager,aci-containers-controller,aci-containers-host,aci-containers-host-ovscni,aci-containers-operator,aci-containers-webhook,cnideploy,openvswitch,opflex": "1278b846947118ec773cbbe74a2570b3deef2ce2500d245766f1fe8988acbfbb"
+  },
+  "schema_version": 1
+}
